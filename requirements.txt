@@ -1,0 +1,5 @@
+trackio>=0.31.5
+huggingface_hub>=0.30
+requests>=2.31
+modal>=1.0
+pytest>=8.0

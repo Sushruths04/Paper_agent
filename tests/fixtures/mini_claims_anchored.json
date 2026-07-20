@@ -1,0 +1,16 @@
+{
+  "FAKE0001": {
+    "title": "Convergence of Toy Gradient Descent on Quadratics",
+    "arxiv_id": "2601.00001",
+    "claims": [
+      {"id": 1, "text": "We prove gradient descent converges linearly on strongly convex quadratics; numerical experiments on synthetic data confirm the rate.", "anchor": "Sec 4, Fig 1"}
+    ]
+  },
+  "FAKE0002": {
+    "title": "Billion-Parameter Frontier Pretraining with Proprietary Data",
+    "arxiv_id": "2601.00002",
+    "claims": [
+      {"id": 1, "text": "Our 70B model pretrained on our internal dataset with human evaluation outperforms GPT-4.", "anchor": "Sec 5"}
+    ]
+  }
+}
