@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+workspace/
+*.log
+factory_state.json
+queue.json
+data/
