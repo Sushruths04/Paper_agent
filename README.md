@@ -1,4 +1,6 @@
-# Paper Factory: ICML 2026 Autonomous Reproduction Challenge
+<p align="center"><img src="docs/banner.svg" alt="Paper Factory" width="100%"></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Modal-1B1B1B?style=for-the-badge" alt="Modal"></p>
 
 This is a plan package to autonomously reproduce ICML 2026 papers and publish verified logbooks to win the HuggingFace challenge (https://huggingface.co/spaces/ICML-2026-agent-repro/challenge). Built 2026-07-20. Deadline: 2026-08-02 (~13 days).
 
