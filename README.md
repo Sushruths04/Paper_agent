@@ -1,6 +1,20 @@
 <p align="center"><img src="docs/banner.svg" alt="Paper Factory" width="100%"></p>
 
-<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Modal-1B1B1B?style=for-the-badge" alt="Modal"></p>
+<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Modal-1B1B1B?style=for-the-badge" alt="Modal"> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"></p>
+
+## At a glance
+
+```mermaid
+flowchart LR
+n0["Pick a paper"] --> n1["Ingest claims"]
+n1["Ingest claims"] --> n2["Run experiments"]
+n2["Run experiments"] --> n3["Build logbook"]
+n3["Build logbook"] --> n4["Audit before publishing"]
+classDef s fill:#eef2ff,stroke:#6366f1,stroke-width:2px,color:#111827
+class n0,n1,n2,n3,n4 s
+```
+
+Planned design. The pipeline is not implemented yet.
 
 This is a plan package to autonomously reproduce ICML 2026 papers and publish verified logbooks to win the HuggingFace challenge (https://huggingface.co/spaces/ICML-2026-agent-repro/challenge). Built 2026-07-20. Deadline: 2026-08-02 (~13 days).
 
