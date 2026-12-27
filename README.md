@@ -1,6 +1,6 @@
 <img src="docs/media/header.webp" width="100%" alt="Paper Factory. A plan for checking research papers automatically.">
 
-**Research papers make claims. Few people have time to check them.** This is a detailed plan for a system that rebuilds a paper's experiment and says whether the claim holds.
+Paper Factory is a detailed plan for a system that rebuilds the experiment in a research paper and reports whether the claim holds.
 
 > **Status: a plan, not a working program.** The design, prompts and tests are written. The pipeline is not.
 
